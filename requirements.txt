@@ -1,0 +1,7 @@
+psycopg2
+sentence-transformers
+python-dotenv
+uuid
+pypdf
+pandas
+openai
